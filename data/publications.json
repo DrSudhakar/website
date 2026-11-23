@@ -31,7 +31,7 @@
     "url": "",
     "featured": false,
     "id": "m02",
-    "citations": 9
+    "citations": 12
   },
   {
     "title": "Emotion Recognition Using Temporally Localized Emotional Events in EEG With Naturalistic Context: DENS Dataset",
@@ -49,7 +49,7 @@
     "url": "",
     "featured": true,
     "id": "m03",
-    "citations": 32
+    "citations": 38
   },
   {
     "title": "Cardiac–Brain Dynamics Depend on Context Familiarity and Their Interaction Predicts Experience of Emotional Arousal",
@@ -66,7 +66,7 @@
     "url": "",
     "featured": true,
     "id": "m04",
-    "citations": 15
+    "citations": 20
   },
   {
     "title": "Dynamic functional connectivity of emotion processing in beta band with naturalistic emotion stimuli",
@@ -83,7 +83,7 @@
     "url": "",
     "featured": true,
     "id": "m05",
-    "citations": 31
+    "citations": 35
   },
   {
     "title": "Effect of Contemplative Debate Practice (from Gelug Tradition) on Emotion Regulation and Experience",
@@ -132,7 +132,8 @@
     "doi": "",
     "url": "",
     "featured": false,
-    "id": "m08"
+    "id": "m08",
+    "citations": 1
   },
   {
     "title": "Cross Cultural Comparison of Emotional Functional Networks",
@@ -191,7 +192,7 @@
     "url": "",
     "featured": false,
     "id": "m11",
-    "citations": 6
+    "citations": 8
   },
   {
     "title": "Context-sensitive interaction dominant brain dynamics during emotional experiences in upper beta band",
@@ -404,23 +405,6 @@
     "id": "m23"
   },
   {
-    "title": "A Cognition-Affect Integrated Model of Emotion",
-    "authors": [
-      "Sudhakar Mishra",
-      "Uma Shanker Tiwary"
-    ],
-    "venue": "arXiv (Cornell University)",
-    "year": 2019,
-    "type": "preprint",
-    "status": "published",
-    "doi": "10.48550/arxiv.1907.02557",
-    "url": "",
-    "featured": false,
-    "citations": 6,
-    "auto": true,
-    "id": "a023"
-  },
-  {
     "title": "Proactive Emotion Tracker: AI-Driven Continuous Mood and Emotion Monitoring",
     "authors": [
       "Mohammad Asif",
@@ -437,7 +421,24 @@
     "doi": "10.48550/arxiv.2401.13722",
     "url": "",
     "featured": false,
-    "citations": 5,
+    "citations": 12,
+    "auto": true,
+    "id": "a023"
+  },
+  {
+    "title": "A Cognition-Affect Integrated Model of Emotion",
+    "authors": [
+      "Sudhakar Mishra",
+      "Uma Shanker Tiwary"
+    ],
+    "venue": "arXiv (Cornell University)",
+    "year": 2019,
+    "type": "preprint",
+    "status": "published",
+    "doi": "10.48550/arxiv.1907.02557",
+    "url": "",
+    "featured": false,
+    "citations": 7,
     "auto": true,
     "id": "a024"
   },
@@ -465,8 +466,8 @@
       "Nicholas E. Myers",
       "Sanjeev Nara",
       "Jose Pérez‐Navarro",
-      "Jose Pérez‐Navarro",
       "Tony Ro",
+      "Natalie Schaworonkow",
       "Joel S. Snyder",
       "Salvador Soto‐Faraco",
       "Narayanan Srinivasan",
