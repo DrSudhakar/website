@@ -13,7 +13,8 @@
     "doi": "",
     "url": "",
     "featured": false,
-    "id": "m01"
+    "id": "m01",
+    "citations": 1
   },
   {
     "title": "Affective Film Dataset from India (AFDI): Creation and Validation with an Indian Sample",
@@ -31,7 +32,7 @@
     "url": "",
     "featured": false,
     "id": "m02",
-    "citations": 12
+    "citations": 6
   },
   {
     "title": "Emotion Recognition Using Temporally Localized Emotional Events in EEG With Naturalistic Context: DENS Dataset",
@@ -49,7 +50,7 @@
     "url": "",
     "featured": true,
     "id": "m03",
-    "citations": 38
+    "citations": 43
   },
   {
     "title": "Cardiac–Brain Dynamics Depend on Context Familiarity and Their Interaction Predicts Experience of Emotional Arousal",
@@ -66,7 +67,7 @@
     "url": "",
     "featured": true,
     "id": "m04",
-    "citations": 20
+    "citations": 23
   },
   {
     "title": "Dynamic functional connectivity of emotion processing in beta band with naturalistic emotion stimuli",
@@ -83,7 +84,7 @@
     "url": "",
     "featured": true,
     "id": "m05",
-    "citations": 35
+    "citations": 48
   },
   {
     "title": "Effect of Contemplative Debate Practice (from Gelug Tradition) on Emotion Regulation and Experience",
@@ -115,7 +116,8 @@
     "doi": "",
     "url": "",
     "featured": false,
-    "id": "m07"
+    "id": "m07",
+    "citations": 1
   },
   {
     "title": "Spatially-Infused Spectrograms for Robust EEG Feature Extraction in Deep Learning Frameworks",
@@ -174,7 +176,7 @@
     "url": "",
     "featured": false,
     "id": "m10",
-    "citations": 2
+    "citations": 4
   },
   {
     "title": "Emotion Recognition in VAD space during Emotional Events using CNN-GRU hybrid model on EEG Signals",
@@ -240,7 +242,8 @@
     "doi": "",
     "url": "",
     "featured": false,
-    "id": "m14"
+    "id": "m14",
+    "citations": 8
   },
   {
     "title": "Selector-Guided Autonomous Curriculum for One-Shot Reinforcement Learning from Verifiable Rewards",
@@ -257,7 +260,8 @@
     "doi": "",
     "url": "https://arxiv.org/abs/2605.01823",
     "featured": true,
-    "id": "m15"
+    "id": "m15",
+    "citations": 1
   },
   {
     "title": "Can You Break RLVER? Probing Adversarial Robustness of RL-Trained Empathetic Agents",
@@ -290,7 +294,8 @@
     "doi": "",
     "url": "https://arxiv.org/abs/2605.07137",
     "featured": false,
-    "id": "m17"
+    "id": "m17",
+    "citations": 1
   },
   {
     "title": "Deep fuzzy framework for emotion recognition using EEG signals and emotion representation in type-2 fuzzy VAD space",
@@ -308,7 +313,7 @@
     "url": "",
     "featured": false,
     "id": "m18",
-    "citations": 8
+    "citations": 10
   },
   {
     "title": "Microstate Transitions Encode Emotional Events",
@@ -342,7 +347,8 @@
     "doi": "",
     "url": "",
     "featured": false,
-    "id": "m20"
+    "id": "m20",
+    "citations": 20
   },
   {
     "title": "An Affective Video Database using Multimedia Content Analysis rated on Indian samples",
@@ -414,81 +420,16 @@
       "Somesh Kumar Maurya",
       "Uma Shanker Tiwary"
     ],
-    "venue": "arXiv (Cornell University)",
+    "venue": "arXiv",
     "year": 2024,
     "type": "preprint",
     "status": "published",
     "doi": "10.48550/arxiv.2401.13722",
     "url": "",
     "featured": false,
-    "citations": 12,
+    "citations": 8,
     "auto": true,
     "id": "a023"
-  },
-  {
-    "title": "A Cognition-Affect Integrated Model of Emotion",
-    "authors": [
-      "Sudhakar Mishra",
-      "Uma Shanker Tiwary"
-    ],
-    "venue": "arXiv (Cornell University)",
-    "year": 2019,
-    "type": "preprint",
-    "status": "published",
-    "doi": "10.48550/arxiv.1907.02557",
-    "url": "",
-    "featured": false,
-    "citations": 7,
-    "auto": true,
-    "id": "a024"
-  },
-  {
-    "title": "An #EEGManyLabs study to test the role of the alpha phase on visual perception (a replication and new evidence)",
-    "authors": [
-      "Manuela Ruzzoli",
-      "Mireia Torralba Cuello",
-      "Nicola Molinaro",
-      "Christopher Benwell",
-      "Dan H Berkowitz",
-      "Debora Brignani",
-      "Luca Falciati",
-      "Lisa‐Marie Greenwood",
-      "Anthony M. Harris",
-      "Christoph Huber‐Huber",
-      "Bradley N. Jack",
-      "Christian Keitel",
-      "Martina Kopčanová",
-      "Christopher R. Madan",
-      "Kyle E. Mathewson",
-      "Sudhakar Mishra",
-      "Sudhakar Mishra",
-      "Piermatteo Morucci",
-      "Nicholas E. Myers",
-      "Sanjeev Nara",
-      "Jose Pérez‐Navarro",
-      "Tony Ro",
-      "Natalie Schaworonkow",
-      "Joel S. Snyder",
-      "Salvador Soto‐Faraco",
-      "Narayanan Srinivasan",
-      "Darinka Trübutschek",
-      "Uma Ajmeria",
-      "Francesca Maria Nannetti",
-      "Agnese Zazio",
-      "Faisal Mushtaq",
-      "Yuri G. Pavlov",
-      "Domenica Veniero"
-    ],
-    "venue": "PsyArXiv (OSF Preprints)",
-    "year": 2023,
-    "type": "preprint",
-    "status": "published",
-    "doi": "10.31234/osf.io/3dhpx",
-    "url": "",
-    "featured": false,
-    "citations": 2,
-    "auto": true,
-    "id": "a025"
   },
   {
     "title": "Analysis of Microstate Organization During Emotional Events",
@@ -497,7 +438,7 @@
       "Narayanan Srinivasan",
       "Uma Shanker Tiwary"
     ],
-    "venue": "arXiv (Cornell University)",
+    "venue": "arXiv",
     "year": 2022,
     "type": "preprint",
     "status": "published",
@@ -506,6 +447,23 @@
     "featured": false,
     "citations": 1,
     "auto": true,
-    "id": "a026"
+    "id": "a024"
+  },
+  {
+    "title": "A Cognition-Affect Integrated Model of Emotion",
+    "authors": [
+      "Sudhakar Mishra",
+      "Uma Shanker Tiwary"
+    ],
+    "venue": "arXiv",
+    "year": 2019,
+    "type": "preprint",
+    "status": "published",
+    "doi": "10.48550/arxiv.1907.02557",
+    "url": "",
+    "featured": false,
+    "citations": 3,
+    "auto": true,
+    "id": "a025"
   }
 ]
