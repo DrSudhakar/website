@@ -1,5 +1,557 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source": "huggingface.co trending text-generation models with a live inference provider",
-  "models": []
+  "models": [
+    {
+      "id": "Amazon-FMR/Ergo",
+      "provider": "hf",
+      "downloads": 22534,
+      "likes": 2506,
+      "trending": 2010,
+      "params_b": 1105.6,
+      "gated": false,
+      "serving": [
+        "amazon-bedrock",
+        "featherless-ai",
+        "reka"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "openai/gpt-oss-20b",
+      "provider": "hf",
+      "downloads": 5501365,
+      "likes": 5289,
+      "trending": 32,
+      "params_b": 20.9,
+      "gated": false,
+      "serving": [
+        "amazon-bedrock",
+        "coreweave",
+        "deepinfra"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "meta-llama/Llama-3.1-8B-Instruct",
+      "provider": "hf",
+      "downloads": 3738384,
+      "likes": 8282,
+      "trending": 24,
+      "params_b": 8.0,
+      "gated": true,
+      "serving": [
+        "amazon-bedrock",
+        "coreweave",
+        "deepinfra"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "meta-llama/Llama-3.2-3B-Instruct",
+      "provider": "hf",
+      "downloads": 623015,
+      "likes": 3162,
+      "trending": 24,
+      "params_b": 3.2,
+      "gated": true,
+      "serving": [
+        "parasail"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "LiquidAI/LFM3-1.7B",
+      "provider": "hf",
+      "downloads": 146995,
+      "likes": 1402,
+      "trending": 21,
+      "params_b": 1.7,
+      "gated": false,
+      "serving": [
+        "liquid"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "zai-org/GLM-5.3",
+      "provider": "hf",
+      "downloads": 634292,
+      "likes": 2509,
+      "trending": 20,
+      "params_b": 753.3,
+      "gated": false,
+      "serving": [
+        "baseten",
+        "cohere",
+        "deepinfra"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "openai/gpt-oss-120b",
+      "provider": "hf",
+      "downloads": 2000426,
+      "likes": 5470,
+      "trending": 19,
+      "params_b": 116.8,
+      "gated": false,
+      "serving": [
+        "amazon-bedrock",
+        "baseten",
+        "cerebras"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "Qwen/Qwen3-Coder-Next",
+      "provider": "hf",
+      "downloads": 371446,
+      "likes": 1750,
+      "trending": 13,
+      "params_b": 79.7,
+      "gated": false,
+      "serving": [
+        "parasail"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Flash",
+      "provider": "hf",
+      "downloads": 753392,
+      "likes": 2350,
+      "trending": 11,
+      "params_b": 290.9,
+      "gated": false,
+      "serving": [
+        "deepinfra",
+        "featherless-ai",
+        "parasail"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "meta-llama/Llama-3.3-70B-Instruct",
+      "provider": "hf",
+      "downloads": 260851,
+      "likes": 3186,
+      "trending": 8,
+      "params_b": 70.6,
+      "gated": true,
+      "serving": [
+        "amazon-bedrock",
+        "coreweave",
+        "deepinfra"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "Qwen/Qwen3-14B",
+      "provider": "hf",
+      "downloads": 12892327,
+      "likes": 557,
+      "trending": 8,
+      "params_b": 14.8,
+      "gated": false,
+      "serving": [
+        "deepinfra"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+      "provider": "hf",
+      "downloads": 506308,
+      "likes": 393,
+      "trending": 8,
+      "params_b": 560.5,
+      "gated": false,
+      "serving": [
+        "baseten",
+        "coreweave",
+        "deepinfra"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+      "provider": "hf",
+      "downloads": 249673,
+      "likes": 276,
+      "trending": 8,
+      "params_b": 31.6,
+      "gated": false,
+      "serving": [
+        "coreweave",
+        "deepinfra",
+        "fireworks-ai"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "ibm-granite/granite-4.2-8b",
+      "provider": "hf",
+      "downloads": 54730,
+      "likes": 137,
+      "trending": 8,
+      "params_b": 8.8,
+      "gated": false,
+      "serving": [
+        "coreweave"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "reflection/Beam-1.0-501B-A23B",
+      "provider": "hf",
+      "downloads": 13057,
+      "likes": 338,
+      "trending": 8,
+      "params_b": 501.3,
+      "gated": false,
+      "serving": [
+        "baseten",
+        "coreweave",
+        "digitalocean"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+      "provider": "hf",
+      "downloads": 45412,
+      "likes": 599,
+      "trending": 7,
+      "params_b": 310.8,
+      "gated": false,
+      "serving": [
+        "cohere",
+        "deepinfra",
+        "featherless-ai"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "microsoft/phi-4",
+      "provider": "hf",
+      "downloads": 185627,
+      "likes": 2332,
+      "trending": 6,
+      "params_b": 14.7,
+      "gated": false,
+      "serving": [
+        "deepinfra"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+      "provider": "hf",
+      "downloads": 1852005,
+      "likes": 1357,
+      "trending": 6,
+      "params_b": 30.5,
+      "gated": false,
+      "serving": [
+        "amazon-bedrock"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
+      "provider": "hf",
+      "downloads": 33884,
+      "likes": 818,
+      "trending": 5,
+      "params_b": 1024.2,
+      "gated": false,
+      "serving": [
+        "deepinfra"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V3.2",
+      "provider": "hf",
+      "downloads": 14104684,
+      "likes": 1523,
+      "trending": 4,
+      "params_b": 685.4,
+      "gated": false,
+      "serving": [
+        "deepinfra",
+        "featherless-ai"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "zai-org/GLM-5.2",
+      "provider": "hf",
+      "downloads": 1012893,
+      "likes": 5111,
+      "trending": 4,
+      "params_b": 753.3,
+      "gated": false,
+      "serving": [
+        "baseten",
+        "coreweave",
+        "deepinfra"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
+      "provider": "hf",
+      "downloads": 44413,
+      "likes": 88,
+      "trending": 4,
+      "params_b": 310.8,
+      "gated": false,
+      "serving": [
+        "featherless-ai"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "LiquidAI/LFM2.5-24B-A2B",
+      "provider": "hf",
+      "downloads": 19309,
+      "likes": 605,
+      "trending": 4,
+      "params_b": 24.0,
+      "gated": false,
+      "serving": [
+        "liquid"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V3",
+      "provider": "hf",
+      "downloads": 906611,
+      "likes": 4092,
+      "trending": 3,
+      "params_b": 684.5,
+      "gated": false,
+      "serving": [
+        "deepinfra"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "openai/gpt-oss-safeguard-20b",
+      "provider": "hf",
+      "downloads": 52378,
+      "likes": 284,
+      "trending": 3,
+      "params_b": 20.9,
+      "gated": false,
+      "serving": [
+        "amazon-bedrock"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "provider": "hf",
+      "downloads": 919876,
+      "likes": 3988,
+      "trending": 3,
+      "params_b": 304.2,
+      "gated": false,
+      "serving": [
+        "baseten",
+        "cohere",
+        "coreweave"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "Qwen/Qwen3-32B",
+      "provider": "hf",
+      "downloads": 4213284,
+      "likes": 763,
+      "trending": 2,
+      "params_b": 32.8,
+      "gated": false,
+      "serving": [
+        "deepinfra"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-R1-0528",
+      "provider": "hf",
+      "downloads": 140058,
+      "likes": 2458,
+      "trending": 2,
+      "params_b": 684.5,
+      "gated": false,
+      "serving": [
+        "deepinfra"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "zai-org/GLM-5",
+      "provider": "hf",
+      "downloads": 174624,
+      "likes": 2010,
+      "trending": 2,
+      "params_b": 753.9,
+      "gated": false,
+      "serving": [
+        "amazon-bedrock"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "Qwen/Qwen3.8-2.4T-A95B",
+      "provider": "hf",
+      "downloads": 29708,
+      "likes": 1405,
+      "trending": 2,
+      "params_b": 2446.2,
+      "gated": false,
+      "serving": [
+        "fireworks-ai"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "Gryphe/MythoMax-L2-13b",
+      "provider": "hf",
+      "downloads": 3062,
+      "likes": 424,
+      "trending": 1,
+      "params_b": null,
+      "gated": false,
+      "serving": [
+        "parasail"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "Sao10K/L3-8B-Lunaris-v1",
+      "provider": "hf",
+      "downloads": 2771,
+      "likes": 151,
+      "trending": 1,
+      "params_b": 8.0,
+      "gated": false,
+      "serving": [
+        "parasail"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+      "provider": "hf",
+      "downloads": 25089,
+      "likes": 810,
+      "trending": 1,
+      "params_b": 235.1,
+      "gated": false,
+      "serving": [
+        "deepinfra",
+        "parasail"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+      "provider": "hf",
+      "downloads": 49492,
+      "likes": 1388,
+      "trending": 1,
+      "params_b": 480.2,
+      "gated": false,
+      "serving": [
+        "deepinfra"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "NousResearch/Hermes-4-405B",
+      "provider": "hf",
+      "downloads": 3785,
+      "likes": 98,
+      "trending": 1,
+      "params_b": 405.9,
+      "gated": false,
+      "serving": [
+        "nebius"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
+      "provider": "hf",
+      "downloads": 123107,
+      "likes": 1024,
+      "trending": 1,
+      "params_b": 81.3,
+      "gated": false,
+      "serving": [
+        "deepinfra",
+        "parasail"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "MiniMaxAI/MiniMax-M2.5",
+      "provider": "hf",
+      "downloads": 178121,
+      "likes": 1394,
+      "trending": 1,
+      "params_b": 228.7,
+      "gated": false,
+      "serving": [
+        "digitalocean"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Pro",
+      "provider": "hf",
+      "downloads": 221712,
+      "likes": 5640,
+      "trending": 1,
+      "params_b": 1598.8,
+      "gated": false,
+      "serving": [
+        "deepinfra"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "provider": "hf",
+      "downloads": 38198,
+      "likes": 878,
+      "trending": 1,
+      "params_b": 1650.5,
+      "gated": false,
+      "serving": [
+        "baseten",
+        "coreweave",
+        "deepinfra"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "Qwen/Qwen2.5-72B-Instruct",
+      "provider": "hf",
+      "downloads": 159656,
+      "likes": 1053,
+      "trending": 0.5,
+      "params_b": 72.7,
+      "gated": false,
+      "serving": [
+        "deepinfra"
+      ],
+      "added": "2026-12-07"
+    }
+  ]
 }
