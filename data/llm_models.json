@@ -1,18 +1,30 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "source": "huggingface.co trending text-generation models with a live inference provider",
   "models": [
     {
+      "id": "PrimeIntellect/INTELLECT-4",
+      "provider": "hf",
+      "downloads": 593,
+      "likes": 125,
+      "trending": 88,
+      "params_b": 284.3,
+      "gated": false,
+      "serving": [
+        "primeintellect"
+      ],
+      "added": "2026-12-21"
+    },
+    {
       "id": "Amazon-FMR/Ergo",
       "provider": "hf",
-      "downloads": 51784,
-      "likes": 3145,
-      "trending": 270,
+      "downloads": 75242,
+      "likes": 3385,
+      "trending": 71,
       "params_b": 1105.6,
       "gated": false,
       "serving": [
         "amazon-bedrock",
-        "featherless-ai",
         "reka"
       ],
       "added": "2026-12-07"
@@ -20,24 +32,24 @@
     {
       "id": "zai-org/GLM-5.3",
       "provider": "hf",
-      "downloads": 584755,
-      "likes": 2600,
-      "trending": 54,
+      "downloads": 662894,
+      "likes": 2656,
+      "trending": 45,
       "params_b": 753.3,
       "gated": false,
       "serving": [
         "baseten",
-        "cohere",
-        "deepinfra"
+        "cloudflare",
+        "cohere"
       ],
       "added": "2026-12-07"
     },
     {
       "id": "meta-llama/Llama-3.1-8B-Instruct",
       "provider": "hf",
-      "downloads": 3469996,
-      "likes": 8378,
-      "trending": 47,
+      "downloads": 3453697,
+      "likes": 8475,
+      "trending": 41,
       "params_b": 8.0,
       "gated": true,
       "serving": [
@@ -50,9 +62,9 @@
     {
       "id": "LiquidAI/LFM3-1.7B",
       "provider": "hf",
-      "downloads": 156438,
-      "likes": 1452,
-      "trending": 41,
+      "downloads": 141743,
+      "likes": 1500,
+      "trending": 40,
       "params_b": 1.7,
       "gated": false,
       "serving": [
@@ -63,9 +75,9 @@
     {
       "id": "openai/gpt-oss-120b",
       "provider": "hf",
-      "downloads": 1820930,
-      "likes": 5505,
-      "trending": 29,
+      "downloads": 1606480,
+      "likes": 5535,
+      "trending": 23,
       "params_b": 116.8,
       "gated": false,
       "serving": [
@@ -76,24 +88,11 @@
       "added": "2026-12-07"
     },
     {
-      "id": "meta-llama/Llama-3.2-3B-Instruct",
-      "provider": "hf",
-      "downloads": 578382,
-      "likes": 3206,
-      "trending": 24,
-      "params_b": 3.2,
-      "gated": true,
-      "serving": [
-        "parasail"
-      ],
-      "added": "2026-12-07"
-    },
-    {
       "id": "openai/gpt-oss-20b",
       "provider": "hf",
-      "downloads": 5498491,
-      "likes": 5329,
-      "trending": 21,
+      "downloads": 5103392,
+      "likes": 5356,
+      "trending": 22,
       "params_b": 20.9,
       "gated": false,
       "serving": [
@@ -104,44 +103,27 @@
       "added": "2026-12-07"
     },
     {
-      "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+      "id": "meta-llama/Llama-3.2-3B-Instruct",
       "provider": "hf",
-      "downloads": 394981,
-      "likes": 426,
-      "trending": 16,
-      "params_b": 560.5,
-      "gated": false,
-      "serving": [
-        "baseten",
-        "deepinfra",
-        "fireworks-ai"
-      ],
-      "added": "2026-12-07"
-    },
-    {
-      "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
-      "provider": "hf",
-      "downloads": 1740361,
-      "likes": 1371,
-      "trending": 11,
-      "params_b": 30.5,
-      "gated": false,
-      "serving": [
-        "amazon-bedrock"
-      ],
-      "added": "2026-12-07"
-    },
-    {
-      "id": "meta-llama/Llama-3.3-70B-Instruct",
-      "provider": "hf",
-      "downloads": 367103,
-      "likes": 3202,
-      "trending": 10,
-      "params_b": 70.6,
+      "downloads": 559346,
+      "likes": 3253,
+      "trending": 20,
+      "params_b": 3.2,
       "gated": true,
       "serving": [
-        "amazon-bedrock",
-        "coreweave",
+        "parasail"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Pro",
+      "provider": "hf",
+      "downloads": 154713,
+      "likes": 5675,
+      "trending": 19,
+      "params_b": 1598.8,
+      "gated": false,
+      "serving": [
         "deepinfra"
       ],
       "added": "2026-12-07"
@@ -149,9 +131,9 @@
     {
       "id": "deepseek-ai/DeepSeek-V4-Flash",
       "provider": "hf",
-      "downloads": 615434,
-      "likes": 2365,
-      "trending": 9,
+      "downloads": 534086,
+      "likes": 2370,
+      "trending": 13,
       "params_b": 290.9,
       "gated": false,
       "serving": [
@@ -162,25 +144,39 @@
       "added": "2026-12-07"
     },
     {
-      "id": "deepseek-ai/DeepSeek-V3.2",
+      "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
       "provider": "hf",
-      "downloads": 15009160,
-      "likes": 1543,
-      "trending": 8,
-      "params_b": 685.4,
+      "downloads": 1524754,
+      "likes": 1383,
+      "trending": 9,
+      "params_b": 30.5,
       "gated": false,
       "serving": [
-        "deepinfra",
-        "featherless-ai"
+        "amazon-bedrock"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "meta-llama/Llama-3.3-70B-Instruct",
+      "provider": "hf",
+      "downloads": 357910,
+      "likes": 3210,
+      "trending": 8,
+      "params_b": 70.6,
+      "gated": true,
+      "serving": [
+        "amazon-bedrock",
+        "cloudflare",
+        "coreweave"
       ],
       "added": "2026-12-07"
     },
     {
       "id": "Qwen/Qwen3-Coder-Next",
       "provider": "hf",
-      "downloads": 378414,
-      "likes": 1764,
-      "trending": 8,
+      "downloads": 370701,
+      "likes": 1773,
+      "trending": 7,
       "params_b": 79.7,
       "gated": false,
       "serving": [
@@ -189,25 +185,27 @@
       "added": "2026-12-07"
     },
     {
-      "id": "LiquidAI/LFM2.5-24B-A2B",
+      "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
       "provider": "hf",
-      "downloads": 17412,
-      "likes": 614,
-      "trending": 8,
-      "params_b": 24.0,
+      "downloads": 140829,
+      "likes": 277,
+      "trending": 7,
+      "params_b": 31.6,
       "gated": false,
       "serving": [
-        "liquid"
+        "coreweave",
+        "deepinfra",
+        "fireworks-ai"
       ],
       "added": "2026-12-07"
     },
     {
-      "id": "Qwen/Qwen3-14B",
+      "id": "microsoft/phi-4",
       "provider": "hf",
-      "downloads": 12745537,
-      "likes": 576,
-      "trending": 7,
-      "params_b": 14.8,
+      "downloads": 268299,
+      "likes": 2342,
+      "trending": 5,
+      "params_b": 14.7,
       "gated": false,
       "serving": [
         "deepinfra"
@@ -215,27 +213,16 @@
       "added": "2026-12-07"
     },
     {
-      "id": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
+      "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
       "provider": "hf",
-      "downloads": 35086,
-      "likes": 827,
-      "trending": 7,
-      "params_b": 1024.2,
+      "downloads": 280887,
+      "likes": 437,
+      "trending": 5,
+      "params_b": 560.5,
       "gated": false,
       "serving": [
-        "deepinfra"
-      ],
-      "added": "2026-12-07"
-    },
-    {
-      "id": "deepseek-ai/DeepSeek-V4-Pro",
-      "provider": "hf",
-      "downloads": 185917,
-      "likes": 5658,
-      "trending": 6,
-      "params_b": 1598.8,
-      "gated": false,
-      "serving": [
+        "baseten",
+        "coreweave",
         "deepinfra"
       ],
       "added": "2026-12-07"
@@ -243,8 +230,8 @@
     {
       "id": "reflection/Beam-1.0-501B-A23B",
       "provider": "hf",
-      "downloads": 13465,
-      "likes": 344,
+      "downloads": 13889,
+      "likes": 350,
       "trending": 5,
       "params_b": 501.3,
       "gated": false,
@@ -256,10 +243,36 @@
       "added": "2026-12-07"
     },
     {
+      "id": "deepseek-ai/DeepSeek-V3",
+      "provider": "hf",
+      "downloads": 1094989,
+      "likes": 4095,
+      "trending": 4,
+      "params_b": 684.5,
+      "gated": false,
+      "serving": [
+        "deepinfra"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "Qwen/Qwen3-30B-A3B",
+      "provider": "hf",
+      "downloads": 970230,
+      "likes": 982,
+      "trending": 4,
+      "params_b": 30.5,
+      "gated": false,
+      "serving": [
+        "deepinfra"
+      ],
+      "added": "2026-12-21"
+    },
+    {
       "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
       "provider": "hf",
-      "downloads": 842875,
-      "likes": 3991,
+      "downloads": 819416,
+      "likes": 3949,
       "trending": 4,
       "params_b": 304.2,
       "gated": false,
@@ -271,54 +284,62 @@
       "added": "2026-12-07"
     },
     {
-      "id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+      "id": "ibm-granite/granite-4.2-8b",
       "provider": "hf",
-      "downloads": 46512,
-      "likes": 602,
+      "downloads": 72896,
+      "likes": 142,
       "trending": 4,
-      "params_b": 310.8,
+      "params_b": 8.8,
       "gated": false,
       "serving": [
-        "deepinfra",
-        "featherless-ai"
+        "coreweave"
       ],
-      "added": "2026-12-07"
+      "added": "2026-12-21"
     },
     {
-      "id": "zai-org/GLM-5.2",
+      "id": "deepseek-ai/DeepSeek-V3-0324",
       "provider": "hf",
-      "downloads": 1222275,
-      "likes": 5115,
+      "downloads": 80865,
+      "likes": 3151,
       "trending": 3,
-      "params_b": 753.3,
+      "params_b": 684.5,
       "gated": false,
       "serving": [
-        "baseten",
-        "coreweave",
+        "featherless-ai"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "Qwen/Qwen3-14B",
+      "provider": "hf",
+      "downloads": 11996448,
+      "likes": 586,
+      "trending": 3,
+      "params_b": 14.8,
+      "gated": false,
+      "serving": [
         "deepinfra"
       ],
       "added": "2026-12-07"
     },
     {
-      "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+      "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
       "provider": "hf",
-      "downloads": 185502,
-      "likes": 280,
+      "downloads": 45824,
+      "likes": 1395,
       "trending": 3,
-      "params_b": 31.6,
+      "params_b": 480.2,
       "gated": false,
       "serving": [
-        "coreweave",
-        "deepinfra",
-        "fireworks-ai"
+        "deepinfra"
       ],
       "added": "2026-12-07"
     },
     {
       "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
       "provider": "hf",
-      "downloads": 40146,
-      "likes": 886,
+      "downloads": 37776,
+      "likes": 877,
       "trending": 3,
       "params_b": 1650.5,
       "gated": false,
@@ -330,63 +351,79 @@
       "added": "2026-12-07"
     },
     {
-      "id": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
+      "id": "deepseek-ai/DeepSeek-R1-0528",
       "provider": "hf",
-      "downloads": 46082,
-      "likes": 91,
-      "trending": 3,
-      "params_b": 310.8,
+      "downloads": 119644,
+      "likes": 2461,
+      "trending": 2,
+      "params_b": 684.5,
       "gated": false,
       "serving": [
+        "deepinfra",
+        "featherless-ai"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V3.2",
+      "provider": "hf",
+      "downloads": 14042441,
+      "likes": 1544,
+      "trending": 2,
+      "params_b": 685.4,
+      "gated": false,
+      "serving": [
+        "deepinfra",
         "featherless-ai"
       ],
       "added": "2026-12-07"
     },
     {
-      "id": "Qwen/Qwen3-32B",
+      "id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
       "provider": "hf",
-      "downloads": 4441665,
-      "likes": 768,
+      "downloads": 336965,
+      "likes": 835,
       "trending": 2,
-      "params_b": 32.8,
+      "params_b": 31.6,
       "gated": false,
       "serving": [
-        "deepinfra"
+        "nebius"
+      ],
+      "added": "2026-12-14"
+    },
+    {
+      "id": "zai-org/GLM-5",
+      "provider": "hf",
+      "downloads": 109530,
+      "likes": 2018,
+      "trending": 2,
+      "params_b": 753.9,
+      "gated": false,
+      "serving": [
+        "amazon-bedrock"
       ],
       "added": "2026-12-07"
     },
     {
-      "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+      "id": "zai-org/GLM-5.2",
       "provider": "hf",
-      "downloads": 51154,
-      "likes": 1390,
+      "downloads": 699051,
+      "likes": 5109,
       "trending": 2,
-      "params_b": 480.2,
+      "params_b": 753.3,
       "gated": false,
       "serving": [
+        "baseten",
+        "coreweave",
         "deepinfra"
-      ],
-      "added": "2026-12-07"
-    },
-    {
-      "id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
-      "provider": "hf",
-      "downloads": 121658,
-      "likes": 1025,
-      "trending": 2,
-      "params_b": 81.3,
-      "gated": false,
-      "serving": [
-        "deepinfra",
-        "parasail"
       ],
       "added": "2026-12-07"
     },
     {
       "id": "Qwen/Qwen3.8-2.4T-A95B",
       "provider": "hf",
-      "downloads": 27197,
-      "likes": 1411,
+      "downloads": 25277,
+      "likes": 1406,
       "trending": 2,
       "params_b": 2446.2,
       "gated": false,
@@ -396,10 +433,63 @@
       "added": "2026-12-07"
     },
     {
+      "id": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
+      "provider": "hf",
+      "downloads": 34372,
+      "likes": 826,
+      "trending": 2,
+      "params_b": 1024.2,
+      "gated": false,
+      "serving": [
+        "deepinfra"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+      "provider": "hf",
+      "downloads": 45884,
+      "likes": 601,
+      "trending": 2,
+      "params_b": 310.8,
+      "gated": false,
+      "serving": [
+        "deepinfra",
+        "featherless-ai"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "LiquidAI/LFM2.5-24B-A2B",
+      "provider": "hf",
+      "downloads": 17168,
+      "likes": 614,
+      "trending": 2,
+      "params_b": 24.0,
+      "gated": false,
+      "serving": [
+        "liquid"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "Gryphe/MythoMax-L2-13b",
+      "provider": "hf",
+      "downloads": 2872,
+      "likes": 425,
+      "trending": 1,
+      "params_b": null,
+      "gated": false,
+      "serving": [
+        "parasail"
+      ],
+      "added": "2026-12-07"
+    },
+    {
       "id": "meta-llama/Llama-3.1-70B-Instruct",
       "provider": "hf",
-      "downloads": 357683,
-      "likes": 1034,
+      "downloads": 461715,
+      "likes": 1036,
       "trending": 1,
       "params_b": 70.6,
       "gated": true,
@@ -409,115 +499,11 @@
       "added": "2026-12-14"
     },
     {
-      "id": "openai/gpt-oss-safeguard-20b",
-      "provider": "hf",
-      "downloads": 57172,
-      "likes": 285,
-      "trending": 1,
-      "params_b": 20.9,
-      "gated": false,
-      "serving": [
-        "amazon-bedrock"
-      ],
-      "added": "2026-12-07"
-    },
-    {
-      "id": "zai-org/GLM-4.6",
-      "provider": "hf",
-      "downloads": 14517,
-      "likes": 1235,
-      "trending": 1,
-      "params_b": 356.8,
-      "gated": false,
-      "serving": [
-        "deepinfra"
-      ],
-      "added": "2026-12-14"
-    },
-    {
-      "id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
-      "provider": "hf",
-      "downloads": 430357,
-      "likes": 833,
-      "trending": 1,
-      "params_b": 31.6,
-      "gated": false,
-      "serving": [
-        "nebius"
-      ],
-      "added": "2026-12-14"
-    },
-    {
-      "id": "zai-org/GLM-4.7",
-      "provider": "hf",
-      "downloads": 41663,
-      "likes": 1956,
-      "trending": 1,
-      "params_b": 358.3,
-      "gated": false,
-      "serving": [
-        "deepinfra"
-      ],
-      "added": "2026-12-14"
-    },
-    {
-      "id": "zai-org/GLM-5",
-      "provider": "hf",
-      "downloads": 123613,
-      "likes": 2016,
-      "trending": 1,
-      "params_b": 753.9,
-      "gated": false,
-      "serving": [
-        "amazon-bedrock"
-      ],
-      "added": "2026-12-07"
-    },
-    {
-      "id": "MiniMaxAI/MiniMax-M2.5",
-      "provider": "hf",
-      "downloads": 126863,
-      "likes": 1396,
-      "trending": 1,
-      "params_b": 228.7,
-      "gated": false,
-      "serving": [
-        "digitalocean"
-      ],
-      "added": "2026-12-07"
-    },
-    {
-      "id": "Gryphe/MythoMax-L2-13b",
-      "provider": "hf",
-      "downloads": 2988,
-      "likes": 424,
-      "trending": 0,
-      "params_b": null,
-      "gated": false,
-      "serving": [
-        "parasail"
-      ],
-      "added": "2026-12-07"
-    },
-    {
-      "id": "Sao10K/L3-8B-Lunaris-v1",
-      "provider": "hf",
-      "downloads": 2428,
-      "likes": 151,
-      "trending": 0,
-      "params_b": 8.0,
-      "gated": false,
-      "serving": [
-        "parasail"
-      ],
-      "added": "2026-12-07"
-    },
-    {
       "id": "Qwen/Qwen2.5-72B-Instruct",
       "provider": "hf",
-      "downloads": 161749,
-      "likes": 1053,
-      "trending": 0,
+      "downloads": 149437,
+      "likes": 1054,
+      "trending": 1,
       "params_b": 72.7,
       "gated": false,
       "serving": [
@@ -526,12 +512,25 @@
       "added": "2026-12-07"
     },
     {
-      "id": "microsoft/phi-4",
+      "id": "Qwen/Qwen2.5-Coder-32B-Instruct",
       "provider": "hf",
-      "downloads": 225248,
-      "likes": 2337,
-      "trending": 0,
-      "params_b": 14.7,
+      "downloads": 409514,
+      "likes": 2224,
+      "trending": 1,
+      "params_b": 32.8,
+      "gated": false,
+      "serving": [
+        "cloudflare"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "Qwen/Qwen3-32B",
+      "provider": "hf",
+      "downloads": 3948480,
+      "likes": 770,
+      "trending": 1,
+      "params_b": 32.8,
       "gated": false,
       "serving": [
         "deepinfra"
@@ -539,17 +538,17 @@
       "added": "2026-12-07"
     },
     {
-      "id": "deepseek-ai/DeepSeek-V3",
+      "id": "tngtech/DeepSeek-TNG-R1T2-Chimera",
       "provider": "hf",
-      "downloads": 1075720,
-      "likes": 4093,
-      "trending": 0,
+      "downloads": 1735,
+      "likes": 288,
+      "trending": 1,
       "params_b": 684.5,
       "gated": false,
       "serving": [
-        "deepinfra"
+        "featherless-ai"
       ],
-      "added": "2026-12-07"
+      "added": "2026-12-21"
     }
   ]
 }

@@ -49,7 +49,7 @@
     "url": "",
     "featured": true,
     "id": "m03",
-    "citations": 38
+    "citations": 37
   },
   {
     "title": "Cardiac–Brain Dynamics Depend on Context Familiarity and Their Interaction Predicts Experience of Emotional Arousal",
@@ -225,7 +225,7 @@
     "url": "",
     "featured": false,
     "id": "m13",
-    "citations": 27
+    "citations": 28
   },
   {
     "title": "Heart rate measurement using video in different user states for online HCI applications",
@@ -438,7 +438,7 @@
     "doi": "10.48550/arxiv.1907.02557",
     "url": "",
     "featured": false,
-    "citations": 8,
+    "citations": 9,
     "auto": true,
     "id": "a024"
   },
@@ -448,7 +448,7 @@
       "Manuela Ruzzoli",
       "Mireia Torralba Cuello",
       "Nicola Molinaro",
-      "Christopher Benwell",
+      "Christopher S. Y. Benwell",
       "Dan H Berkowitz",
       "Debora Brignani",
       "Luca Falciati",
@@ -459,7 +459,7 @@
       "Christian Keitel",
       "Martina Kopčanová",
       "Christopher R. Madan",
-      "Kyle E. Mathewson",
+      "Kyle Elliott Mathewson",
       "Sudhakar Mishra",
       "Sudhakar Mishra",
       "Piermatteo Morucci",
